@@ -1,5 +1,13 @@
 print("hello world")
 
-
-
 print("shodrus is the best")
+print(type(15))
+print(type("15"))
+print(type(15.0))
+print(type(True))
+print(type("true"))
+print(type(-7))
+print(type(0.25))
+print(type(""))
+print(type("3.14"))
+print(type(False))
